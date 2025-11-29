@@ -1,0 +1,85 @@
+# === Node / JavaScript ===
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Builds & caches
+dist/
+build/
+.cache/
+
+# === Next.js (frontend) ===
+.next/
+.turbo/
+.vercel/
+*.log
+
+# === Environment & secrets ===
+.env
+*.env.local
+*.env.development.local
+*.env.test.local
+*.env.production.local
+backend/.env
+frontend/.env
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+.Python
+.venv/
+venv/
+env/
+env.bak/
+.pytest_cache/
+.mypy_cache/
+
+# === Jupyter / notebooks ===
+.ipynb_checkpoints/
+
+# === Editor / OS files ===
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.orig
+*.bak
+.vscode/
+.idea/
+
+# === Project-specific data ===
+# Agent SDK local config (should not be committed with real keys)
+backend/agent-sdk/local_config.py
+
+# Uploaded / generated DOCX files and task data
+backend/data/task/
+backend/storage/
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Python virtual environments
+venv/
+.venv/
+backend/.venv*/
+
+# Local, private config (DO NOT COMMIT REAL KEYS)
+backend/agent-sdk/local_config.py
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+
+
